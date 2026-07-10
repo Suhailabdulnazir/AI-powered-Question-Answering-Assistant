@@ -1,0 +1,12 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+.env
+data/uploads/*
+data/chroma/*
+.git/
+.gitignore
+.DS_Store
+tests/
+*.md

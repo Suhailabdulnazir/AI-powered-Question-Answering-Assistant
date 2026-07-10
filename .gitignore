@@ -1,0 +1,28 @@
+# Python environments
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# Secrets — critical
+.env
+.env.example
+
+# Data (persistent runtime data, not source)
+data/uploads/*
+data/chroma/*
+data/documents_registry.json
+!data/uploads/.gitkeep
+!data/chroma/.gitkeep
+
+# OS
+.DS_Store
+
+# IDE
+.vscode/
+
+# pytest cache
+.pytest_cache/
+
+# HuggingFace model cache (if it ever gets created locally in-project)
+.cache/
