@@ -33,7 +33,7 @@ flowchart LR
 - **PyMuPDF** — PDF text extraction with page-level metadata
 - **Streamlit** — frontend UI
 - **Docker / Docker Compose** — containerized deployment
-
+'''
 ## Project Structure
 QA_RAG/
 ├── app/
@@ -56,6 +56,7 @@ QA_RAG/
 ├── data/                        # PDFs, ChromaDB storage, document registry (persistent)
 ├── Dockerfile.api / Dockerfile.streamlit / docker-compose.yml
 └── requirements*.txt
+'''
 
 ## Setup Instructions
 
