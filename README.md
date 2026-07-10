@@ -33,30 +33,36 @@ flowchart LR
 - **PyMuPDF** — PDF text extraction with page-level metadata
 - **Streamlit** — frontend UI
 - **Docker / Docker Compose** — containerized deployment
-'''
 ## Project Structure
+
+```
 QA_RAG/
 ├── app/
 │   ├── main.py                  # FastAPI app, middleware, global error handler
 │   ├── config.py                # Environment/settings management
 │   ├── logging_config.py        # Structured logging setup
-│   ├── models/schemas.py        # Pydantic request/response models
+│   ├── models/
+│   │   └── schemas.py           # Pydantic request/response models
 │   ├── routers/
 │   │   ├── documents.py         # upload, list, delete endpoints
-│   │   └── chat.py              # chat endpoint
+│   │   └── chat.py               # chat endpoint
 │   ├── services/
 │   │   ├── pdf_extractor.py     # PyMuPDF extraction + LangChain Document conversion
 │   │   ├── text_splitter.py     # LangChain RecursiveCharacterTextSplitter wrapper
 │   │   ├── vector_store.py      # ChromaDB + embeddings wrapper
 │   │   ├── document_registry.py # JSON-backed document metadata store
 │   │   └── rag_chain.py         # Retrieval, query rewriting, grounded answer generation
-│   └── utils/validation.py      # Upload validation, filename sanitization
-├── streamlit_app/app.py         # Streamlit frontend
+│   └── utils/
+│       └── validation.py        # Upload validation, filename sanitization
+├── streamlit_app/
+│   └── app.py                   # Streamlit frontend
 ├── tests/                       # pytest unit tests
 ├── data/                        # PDFs, ChromaDB storage, document registry (persistent)
-├── Dockerfile.api / Dockerfile.streamlit / docker-compose.yml
+├── Dockerfile.api
+├── Dockerfile.streamlit
+├── docker-compose.yml
 └── requirements*.txt
-'''
+```
 
 ## Setup Instructions
 
